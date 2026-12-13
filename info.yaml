@@ -23,34 +23,33 @@ project:
 # This section is for the datasheet/website. Use descriptive names (e.g., RX, TX, MOSI, SCL, SEG_A, etc.).
 pinout:
   # Inputs
-ui[0]: "LOAD_SCK"
-ui[1]: "LOAD_MOSI"
-ui[2]: "LOAD_CS_N"
-ui[3]: "RUN"
-ui[4]: "SPARE_IN4"
-ui[5]: "SPARE_IN5"
-ui[6]: "SPARE_IN6"
-ui[7]: "SPARE_IN7"
+  ui[0]: "LOAD_SCK"
+  ui[1]: "LOAD_MOSI"
+  ui[2]: "LOAD_CS_N"
+  ui[3]: "RUN"
+  ui[4]: "SPARE_IN4"
+  ui[5]: "SPARE_IN5"
+  ui[6]: "SPARE_IN6"
+  ui[7]: "SPARE_IN7"
 
-# Outputs
-uo[0]: "LOAD_MISO"
-uo[1]: "RUNNING"
-uo[2]: "HALTED"
-uo[3]: "ERROR"
-uo[4]: "SPARE_OUT4"
-uo[5]: "SPARE_OUT5"
-uo[6]: "SPARE_OUT6"
-uo[7]: "SPARE_OUT7"
+  # Outputs
+  uo[0]: "LOAD_MISO"
+  uo[1]: "RUNNING"
+  uo[2]: "HALTED"
+  uo[3]: "ERROR"
+  uo[4]: "SPARE_OUT4"
+  uo[5]: "SPARE_OUT5"
+  uo[6]: "SPARE_OUT6"
+  uo[7]: "SPARE_OUT7"
 
-# Bidirectional pins
-uio[0]: "LANE0"
-uio[1]: "LANE1"
-uio[2]: "LANE2"
-uio[3]: "LANE3"
-uio[4]: "LANE4"
-uio[5]: "LANE5"
-uio[6]: "LANE6"
-uio[7]: "LANE7"
-
+  # Bidirectional pins
+  uio[0]: "LANE0"
+  uio[1]: "LANE1"
+  uio[2]: "LANE2"
+  uio[3]: "LANE3"
+  uio[4]: "LANE4"
+  uio[5]: "LANE5"
+  uio[6]: "LANE6"
+  uio[7]: "LANE7"
 # Do not change!
 yaml_version: 6
