@@ -9,12 +9,12 @@ You can also include images in this folder and reference them in the markdown. E
 
 ## How it works
 
-Explain how your project works
+"A small programmable CPU for reading and writing pins with exact timing. UART, SPI and I2C are programs for it."
 
 ## How to test
 
-Explain how to use your project
+"Not ready yet. Instructions will follow."
 
 ## External hardware
 
-List external hardware used in your project (e.g. PMOD, LED display, etc), if any
+"None yet."
